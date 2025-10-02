@@ -1,1 +1,1 @@
-# Picking-Numbers-ALGO
+# Picking-Numbers-ALGO.The function counts the frequency of each number, then finds the largest subset where the absolute difference between any two numbers is ≤ 1 by summing adjacent frequencies. This avoids O(n²) nested loops and is much faster.
